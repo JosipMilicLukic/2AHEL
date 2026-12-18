@@ -1,7 +1,14 @@
 //# Kundenanforderung – Digitales Adressbuch
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
+//**Vornamen, den Nachnamen und die E-Mail-Adresse**
+struct  Kontakt {
+    char* vorname;
+    char* nachname;
+    char* email;
+};
 
 
 //**Eine einfache textbasierte Bedienung, bei der ich über die Tastatur auswählen kann**,
@@ -12,22 +19,15 @@ void menu() {
     printf("1. Kontakt anlegen\n");
     printf("2. Kontakt suchen\n");
     printf("3. Kontakt bearbeiten\n");
-    printf("4. Kontakt löschen\n");
+    printf("4. Kontakt loeschen\n");
     printf("5. Alle Kontakte anzeigen\n");
     printf("6. Beenden\n");
     printf("Ihre Auswahl: ");
     scanf("%d", &choice);
     while (!correct) 
-        printf("Ungültige Auswahl.");
+        printf("Ungueltige Auswahl.");
     return choice;
 }
-
-//**Vornamen, den Nachnamen und die E-Mail-Adresse**
-struct  Kontakt {
-    char* vorname;
-    char* nachname;
-    char* email;
-};
 
 //Create
 void create(char* vorname, char* nachname, char* email, int i) {
@@ -55,7 +55,6 @@ void create(char* vorname, char* nachname, char* email, int i) {
 
 //**kleines Computerprogramm**
 int main () {
-    int i = 0;
 
-
+   return 0;
 }
